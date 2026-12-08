@@ -1,0 +1,168 @@
+{
+  "course": "FINM3414 Financial Institutions Management",
+  "source_locators": {
+    "N26": {
+      "title": "End-of-semester exam notice",
+      "original_format": "Image",
+      "page_or_slide_count": 1
+    },
+    "E25": {
+      "title": "2025 practice selected questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 5
+    },
+    "P01": {
+      "title": "End-of-semester practice suggested solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 4
+    },
+    "S00": {
+      "title": "Seminar 1 introduction",
+      "original_format": "PowerPoint",
+      "page_or_slide_count": 8
+    },
+    "S89": {
+      "title": "Seminar 5, Topics 8 and 9 — Raising Debt and Debt Market Case Studies",
+      "original_format": "PDF",
+      "page_or_slide_count": 42
+    },
+    "S10": {
+      "title": "Seminar 6, Topic 10 — Debt management",
+      "original_format": "PDF",
+      "page_or_slide_count": 25
+    },
+    "T03A": {
+      "title": "Separate Tutorial 3 answers",
+      "original_format": "PDF",
+      "page_or_slide_count": 8
+    },
+    "A01": {
+      "title": "Private credit background memo",
+      "original_format": "PDF",
+      "page_or_slide_count": 12
+    },
+    "S01": {
+      "title": "Topic 1 — Financial systems",
+      "original_format": "PowerPoint",
+      "page_or_slide_count": 36
+    },
+    "T01": {
+      "title": "Tutorial 1 — Questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 5
+    },
+    "S02": {
+      "title": "Topic 2 — Financial stability",
+      "original_format": "PowerPoint",
+      "page_or_slide_count": 43
+    },
+    "T02": {
+      "title": "Tutorial 2 — Questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 6
+    },
+    "S03": {
+      "title": "Topic 3 — ADIs and shadow banks",
+      "original_format": "PowerPoint",
+      "page_or_slide_count": 47
+    },
+    "T03": {
+      "title": "Tutorial 3 — Questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 4
+    },
+    "S04": {
+      "title": "Topic 4 — ADI capital structure",
+      "original_format": "PowerPoint",
+      "page_or_slide_count": 43
+    },
+    "T04": {
+      "title": "Tutorial 4 — Questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 3
+    },
+    "S05": {
+      "title": "Topic 5 — Superannuation",
+      "original_format": "PowerPoint",
+      "page_or_slide_count": 47
+    },
+    "T05": {
+      "title": "Tutorial 5 — Questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 2
+    },
+    "S06": {
+      "title": "Topic 6 — Funds management",
+      "original_format": "PowerPoint",
+      "page_or_slide_count": 41
+    },
+    "T06": {
+      "title": "Tutorial 6 — Questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 4
+    },
+    "S07": {
+      "title": "Topic 7 — Private equity",
+      "original_format": "PowerPoint",
+      "page_or_slide_count": 70
+    },
+    "T07": {
+      "title": "Tutorial 7 — Questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 6
+    },
+    "T08": {
+      "title": "Tutorial 8 — Questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 5
+    },
+    "T09": {
+      "title": "Tutorial 9 — Questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 6
+    },
+    "T10": {
+      "title": "Tutorial 10 — Questions and solutions",
+      "original_format": "Word",
+      "page_or_slide_count": 6
+    }
+  },
+  "reference_file_sha256": {
+    "CATALOG.md": "1a20a1c746accc84cb3ed5af3bfeaa6765f6a18dd25198295b47fa4c626fc2ff",
+    "CONVENTIONS.md": "6061ed9d4b398a72b8673dafadacc7745d00efb4abcb0a3e579b81fb3690ce53",
+    "EXAM-SCOPE.md": "37c13f00df88148f9220b21dddf7d386c092d62b9bd7baf3045e51fcf31083e3",
+    "FORMULAS.md": "c908eee419e1522bdb4b57b67a14bb7702a7e157b972810962c1cd7197b34015",
+    "GRAPH-STYLE.md": "1a579c0c94d7276a5371f44f9b150970a890a98416488c7932e271f277ae9ad0",
+    "INDEX.md": "8e77d8949da6d5ddd7f1ecd0a0b654c58abf9ec7c1da3f655c53c6892b4374cc",
+    "NAVIGATION.json": "286e4e2b8be59222412ee6b5e82626881881a5998d4ed282f6ac48d0a8c9c103",
+    "PATTERNS.md": "33029b91e403b59bc2378e7e54664cfa8fa2c5734a44707688281a4eecc9c53f",
+    "QUESTIONS.md": "588288cb7e07c645d7c2092b6b7169fb7da8863fdbfe8409a4013ce807054452",
+    "README.md": "0213b9bedcc4c1468691bf3b0573877cc9ee06727c88e4429035c21d4d01bed7",
+    "SOURCE-NOTES.md": "604a5769f4ae2f25ca708b024cd4db3a1eba7561752afa5f2c670a3e77f1119b",
+    "practice-e25-q1.md": "9da1944bc27dcbe1e2135946eae46bc1ce72a492e4d4adb413b121b234a520ad",
+    "practice-e25-q2.md": "ecf6ec20fcd81500ed6220f0a67fa9e214d26ba5bde73d05d06184fd75027efa",
+    "practice-e25-q3.md": "50a31902058cda179fe2bb06b5b6e31ddeae32bec31376eec4fedd8e6d986304",
+    "practice-p01-q1.md": "ae8678914fa86a0a73e98fd55ac1dd0bca9df7aec12a03dedf8e84339aece80a",
+    "practice-p01-q2.md": "78605d00fa856bd2deb5b7cb86f6f1ca96a2fc67be1378cbce45aece0f5c10b3",
+    "practice-p01-q3.md": "440159d02f1059ef873952bbe621927d97b25e5bbd209baa677d09fb8847bc12",
+    "topic-01.md": "1ce9fee5c9fff7eb32517f8224f5544e7bbf2a280e04253fe68b7bcceece1be8",
+    "topic-02.md": "600bf639140091a8781b5c87ff41c39c79da4928a8fd8c93265a9ddeb5cb5dc6",
+    "topic-03.md": "ebb890d672873bb696749c13067f1ed9a8232cda035461229cc0bc8785b36ded",
+    "topic-04.md": "99ae5e8901f934d7c889fada4f1e257eaafd50f916dfb4d2f0c0e24d3fc8e534",
+    "topic-05.md": "c35ad4e3ef2e74dd49ddb079ffd366a9a65151fb2797127b7637547e78e28930",
+    "topic-06.md": "523099bd9169ca641e850989cad3575438b4e27624d7e65f720021229d66b361",
+    "topic-07.md": "51df95f9be9565c137d365fc1cbfc0c4f42e46eb37c0ad4e790b31d878c75dc5",
+    "topic-08.md": "063fae86e93c2dddb11ed16fdf1f905e6352690ca50b2867780814347aa6bfcd",
+    "topic-09.md": "7a9f01df5a6f196adf8a575a94f1fa570b9d9d7fb26f417ab00d27ca2d7837c7",
+    "topic-10.md": "5657ff731c212661433fdd9826bf9749c6dda420569f9fe87fd1135326802733",
+    "worked-adi.md": "0554fca943df6e5a6987ec0aa51e23e12e6dd1291f0db9e1158a7a5a8356aa2d",
+    "worked-bonds.md": "867c4704a1357f7ad710b737abee833309f4474cd2f70302ea1af3409075635a",
+    "worked-funding.md": "e86d97182a0f85ae287509e7d207ac5d177bc69f546318bb872038344d925f74",
+    "worked-lbo.md": "3cc41c40f315ab0504dac7e504d05af40271afffaa77d115ba4fe2fb2d35b253",
+    "worked-leverage.md": "e93b75609d6b862b996be8e1f4986fe804a0329788767d6c5fa2a01bba1949e3",
+    "worked-portfolio.md": "e4966a70f49c640b48c6ddcf878e0b80fee59c8613ebb85d1c08cb06ac67dab6",
+    "worked-qtc.md": "49d183fd1afd538ed661e10041df131671a5ced258847d11ee8e97970be5ae9d",
+    "worked-super.md": "88dc0ab27069a5976c6a355de4a7a10b5e75a3dba5b7cff01a347b24e7a3db84",
+    "worked-waterfall.md": "e6cb8926f07832ebf1073fe5608b6284f57ad98fecc70223cb6a875e916c086b"
+  }
+}

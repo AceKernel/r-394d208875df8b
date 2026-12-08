@@ -1,0 +1,718 @@
+{
+  "index": "INDEX.md",
+  "scope": "EXAM-SCOPE.md",
+  "formulas": "FORMULAS.md",
+  "patterns": "PATTERNS.md",
+  "topics": [
+    {
+      "number": 1,
+      "topic": "Financial systems",
+      "keywords": [
+        "settlement",
+        "intermediation",
+        "time transfer",
+        "liquidity transformation",
+        "risk transfer",
+        "bank-centric",
+        "ASX versus US"
+      ],
+      "method": "topic-01.md",
+      "worked": []
+    },
+    {
+      "number": 2,
+      "topic": "Financial stability",
+      "keywords": [
+        "systemic risk",
+        "RBA",
+        "APRA",
+        "FCS",
+        "LCR",
+        "capital",
+        "macroprudential",
+        "CFR",
+        "GFC",
+        "COVID"
+      ],
+      "method": "topic-02.md",
+      "worked": [
+        "worked-adi.md"
+      ]
+    },
+    {
+      "number": 3,
+      "topic": "ADIs and shadow banks",
+      "keywords": [
+        "NIM",
+        "LVR",
+        "RWA",
+        "ROE",
+        "SPV",
+        "tranches",
+        "RFC",
+        "FCS",
+        "ESA",
+        "RITS",
+        "NPP"
+      ],
+      "method": "topic-03.md",
+      "worked": [
+        "worked-adi.md",
+        "practice-e25-q3.md"
+      ]
+    },
+    {
+      "number": 4,
+      "topic": "ADI capital structure",
+      "keywords": [
+        "CET1",
+        "AT1",
+        "Tier 2",
+        "D-SIB",
+        "LAC",
+        "covered bond",
+        "structured note",
+        "NCD",
+        "offshore",
+        "green bonds"
+      ],
+      "method": "topic-04.md",
+      "worked": [
+        "worked-funding.md",
+        "practice-e25-q1.md",
+        "practice-p01-q1.md"
+      ]
+    },
+    {
+      "number": 5,
+      "topic": "Superannuation",
+      "keywords": [
+        "age pension",
+        "asset test",
+        "drawdowns",
+        "accumulation",
+        "defined benefit",
+        "annuity",
+        "longevity",
+        "sequence",
+        "SMSF"
+      ],
+      "method": "topic-05.md",
+      "worked": [
+        "worked-super.md"
+      ]
+    },
+    {
+      "number": 6,
+      "topic": "Funds management",
+      "keywords": [
+        "portfolio variance",
+        "covariance",
+        "strategic",
+        "tactical",
+        "hedge funds",
+        "diversification",
+        "active",
+        "passive"
+      ],
+      "method": "topic-06.md",
+      "worked": [
+        "worked-portfolio.md"
+      ]
+    },
+    {
+      "number": 7,
+      "topic": "Private equity",
+      "keywords": [
+        "LP",
+        "GP",
+        "preferred return",
+        "catch-up",
+        "carry",
+        "TVPI",
+        "LBO",
+        "MOIC",
+        "IRR",
+        "Outback",
+        "Swoop",
+        "Longshot"
+      ],
+      "method": "topic-07.md",
+      "worked": [
+        "worked-waterfall.md",
+        "worked-lbo.md"
+      ]
+    },
+    {
+      "number": 8,
+      "topic": "Raising debt",
+      "keywords": [
+        "WACC",
+        "CAPM",
+        "DSCR",
+        "covenants",
+        "default",
+        "leverage",
+        "Ace MBO",
+        "market access",
+        "currency hedge"
+      ],
+      "method": "topic-08.md",
+      "worked": [
+        "worked-leverage.md",
+        "practice-e25-q2.md",
+        "practice-p01-q2.md"
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Debt market cases",
+      "keywords": [
+        "Treasury",
+        "ACGB",
+        "fiscal risk",
+        "bond price",
+        "high yield",
+        "private credit",
+        "Milken",
+        "Bathla",
+        "GFC"
+      ],
+      "method": "topic-09.md",
+      "worked": [
+        "worked-bonds.md",
+        "practice-e25-q3.md",
+        "practice-p01-q3.md"
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Debt management",
+      "keywords": [
+        "QTC",
+        "FINA",
+        "PLL",
+        "funding",
+        "BBSW",
+        "inverse floater",
+        "hedging",
+        "swap",
+        "Orange County"
+      ],
+      "method": "topic-10.md",
+      "worked": [
+        "worked-qtc.md"
+      ]
+    }
+  ],
+  "practice_questions": [
+    {
+      "source": "E25",
+      "question": 1,
+      "marks": 5,
+      "source_pages": "2-3",
+      "worked": "practice-e25-q1.md"
+    },
+    {
+      "source": "E25",
+      "question": 2,
+      "marks": 5,
+      "source_pages": "3-4",
+      "worked": "practice-e25-q2.md"
+    },
+    {
+      "source": "E25",
+      "question": 3,
+      "marks": 5,
+      "source_pages": "4-5",
+      "worked": "practice-e25-q3.md"
+    },
+    {
+      "source": "P01",
+      "question": 1,
+      "marks": 5,
+      "source_pages": "1",
+      "worked": "practice-p01-q1.md"
+    },
+    {
+      "source": "P01",
+      "question": 2,
+      "marks": 5,
+      "source_pages": "2-3",
+      "worked": "practice-p01-q2.md"
+    },
+    {
+      "source": "P01",
+      "question": 3,
+      "marks": 5,
+      "source_pages": "3-4",
+      "worked": "practice-p01-q3.md"
+    }
+  ],
+  "tutorial_questions": [
+    {
+      "source": "T01",
+      "question": 1,
+      "task": "Four financial-system functions",
+      "source_pages": "1",
+      "topic": "topic-01.md",
+      "worked": null
+    },
+    {
+      "source": "T01",
+      "question": 2,
+      "task": "ASX and US top-equity sector comparison",
+      "source_pages": "1-3",
+      "topic": "topic-01.md",
+      "worked": null
+    },
+    {
+      "source": "T01",
+      "question": 3,
+      "task": "Australian and US debt-market scale",
+      "source_pages": "3-4",
+      "topic": "topic-01.md",
+      "worked": null
+    },
+    {
+      "source": "T01",
+      "question": 4,
+      "task": "Barrenjoey and IAG roles",
+      "source_pages": "4",
+      "topic": "topic-01.md",
+      "worked": null
+    },
+    {
+      "source": "T01",
+      "question": 5,
+      "task": "Bank credit share, RBA D2 and US comparison",
+      "source_pages": "5",
+      "topic": "topic-01.md",
+      "worked": null
+    },
+    {
+      "source": "T02",
+      "question": 1,
+      "task": "Stability and who is affected",
+      "source_pages": "1",
+      "topic": "topic-02.md",
+      "worked": null
+    },
+    {
+      "source": "T02",
+      "question": 2,
+      "task": "Australian consequences of instability",
+      "source_pages": "1-4",
+      "topic": "topic-02.md",
+      "worked": null
+    },
+    {
+      "source": "T02",
+      "question": 3,
+      "task": "GFC drivers versus COVID",
+      "source_pages": "4-5",
+      "topic": "topic-02.md",
+      "worked": null
+    },
+    {
+      "source": "T02",
+      "question": 4,
+      "task": "Payments outage and liquidity contagion",
+      "source_pages": "5-6",
+      "topic": "topic-02.md",
+      "worked": null
+    },
+    {
+      "source": "T02",
+      "question": 5,
+      "task": "RBA Financial Stability Review, April 2025",
+      "source_pages": "6",
+      "topic": "topic-02.md",
+      "worked": null
+    },
+    {
+      "source": "T03",
+      "question": 1,
+      "task": "ADIs versus non-bank lenders",
+      "source_pages": "1",
+      "topic": "topic-03.md",
+      "worked": null
+    },
+    {
+      "source": "T03",
+      "question": 2,
+      "task": "Major versus regional bank profit and assets",
+      "source_pages": "1-2",
+      "topic": "topic-03.md",
+      "worked": null
+    },
+    {
+      "source": "T03",
+      "question": 3,
+      "task": "NBFI versus bank systemic risks",
+      "source_pages": "2-3",
+      "topic": "topic-03.md",
+      "worked": null
+    },
+    {
+      "source": "T03",
+      "question": 4,
+      "task": "RBA, clearing and settlement roles",
+      "source_pages": "3",
+      "topic": "topic-03.md",
+      "worked": null
+    },
+    {
+      "source": "T03",
+      "question": 5,
+      "task": "Borrowing from a bank or non-bank",
+      "source_pages": "3-4",
+      "topic": "topic-03.md",
+      "worked": null
+    },
+    {
+      "source": "T04",
+      "question": 1,
+      "task": "D-SIB criteria and Macquarie comparison",
+      "source_pages": "1",
+      "topic": "topic-04.md",
+      "worked": null
+    },
+    {
+      "source": "T04",
+      "question": 2,
+      "task": "AT1 transition, CET1 and Tier 2",
+      "source_pages": "1",
+      "topic": "topic-04.md",
+      "worked": null
+    },
+    {
+      "source": "T04",
+      "question": 3,
+      "task": "Retail deposit versus wholesale funding costs",
+      "source_pages": "1-2",
+      "topic": "topic-04.md",
+      "worked": "worked-funding.md"
+    },
+    {
+      "source": "T04",
+      "question": 4,
+      "task": "Subordinated debt, covered, structured and green funding",
+      "source_pages": "2-3",
+      "topic": "topic-04.md",
+      "worked": null
+    },
+    {
+      "source": "T04",
+      "question": 5,
+      "task": "Reasons to issue debt offshore",
+      "source_pages": "3",
+      "topic": "topic-04.md",
+      "worked": null
+    },
+    {
+      "source": "T05",
+      "question": 1,
+      "task": "What superannuation does",
+      "source_pages": "1",
+      "topic": "topic-05.md",
+      "worked": null
+    },
+    {
+      "source": "T05",
+      "question": 2,
+      "task": "Choose and compare industry, retail and SMSF structures",
+      "source_pages": "1-2",
+      "topic": "topic-05.md",
+      "worked": null
+    },
+    {
+      "source": "T05",
+      "question": 3,
+      "task": "Conservative mid-career investment choices",
+      "source_pages": "2",
+      "topic": "topic-05.md",
+      "worked": null
+    },
+    {
+      "source": "T05",
+      "question": 4,
+      "task": "Longevity, sequence and inflation risks",
+      "source_pages": "2",
+      "topic": "topic-05.md",
+      "worked": null
+    },
+    {
+      "source": "T06",
+      "question": 1,
+      "task": "Diversification, variance and covariance",
+      "source_pages": "1-2",
+      "topic": "topic-06.md",
+      "worked": "worked-portfolio.md"
+    },
+    {
+      "source": "T06",
+      "question": 2,
+      "task": "Active fund versus a benchmark",
+      "source_pages": "2-3",
+      "topic": "topic-06.md",
+      "worked": null
+    },
+    {
+      "source": "T06",
+      "question": 3,
+      "task": "Tactical positioning and hedge direction",
+      "source_pages": "3",
+      "topic": "topic-06.md",
+      "worked": null
+    },
+    {
+      "source": "T06",
+      "question": 4,
+      "task": "Hedge funds versus conventional funds",
+      "source_pages": "3",
+      "topic": "topic-06.md",
+      "worked": null
+    },
+    {
+      "source": "T06",
+      "question": 5,
+      "task": "Traditional and alternative assets",
+      "source_pages": "3-4",
+      "topic": "topic-06.md",
+      "worked": null
+    },
+    {
+      "source": "T07",
+      "question": 1,
+      "task": "PE versus public equity",
+      "source_pages": "1",
+      "topic": "topic-07.md",
+      "worked": null
+    },
+    {
+      "source": "T07",
+      "question": 2,
+      "task": "Private equity firm and sourced transaction case",
+      "source_pages": "1-2",
+      "topic": "topic-07.md",
+      "worked": null
+    },
+    {
+      "source": "T07",
+      "question": 3,
+      "task": "LP and GP distributions, fees and TVPI",
+      "source_pages": "2-3",
+      "topic": "topic-07.md",
+      "worked": "worked-waterfall.md"
+    },
+    {
+      "source": "T07",
+      "question": 4,
+      "task": "LBO value creation and Bain/Outback",
+      "source_pages": "3-5",
+      "topic": "topic-07.md",
+      "worked": "worked-lbo.md"
+    },
+    {
+      "source": "T07",
+      "question": 5,
+      "task": "Control, growth and structured equity",
+      "source_pages": "5-6",
+      "topic": "topic-07.md",
+      "worked": null
+    },
+    {
+      "source": "T08",
+      "question": 1,
+      "task": "Debt-like and equity-like hybrid features",
+      "source_pages": "1",
+      "topic": "topic-08.md",
+      "worked": null
+    },
+    {
+      "source": "T08",
+      "question": 2,
+      "task": "Debt sources by borrower size and type",
+      "source_pages": "1-2",
+      "topic": "topic-08.md",
+      "worked": null
+    },
+    {
+      "source": "T08",
+      "question": 3,
+      "task": "Financial covenants and case thresholds",
+      "source_pages": "2",
+      "topic": "topic-08.md",
+      "worked": "worked-leverage.md"
+    },
+    {
+      "source": "T08",
+      "question": 4,
+      "task": "Woolworths, Fortescue and Westpac debt",
+      "source_pages": "2-4",
+      "topic": "topic-08.md",
+      "worked": "worked-bonds.md"
+    },
+    {
+      "source": "T08",
+      "question": 5,
+      "task": "Ace MBO financing and scenario inputs",
+      "source_pages": "4",
+      "topic": "topic-08.md",
+      "worked": "worked-leverage.md"
+    },
+    {
+      "source": "T08",
+      "question": 6,
+      "task": "WACC, CAPM and relevering beta",
+      "source_pages": "4-5",
+      "topic": "topic-08.md",
+      "worked": "worked-leverage.md"
+    },
+    {
+      "source": "T08",
+      "question": 7,
+      "task": "Default types and the CFO response",
+      "source_pages": "5",
+      "topic": "topic-08.md",
+      "worked": null
+    },
+    {
+      "source": "T09",
+      "question": 1,
+      "task": "Milken, high yield and RJR Nabisco",
+      "source_pages": "1-2",
+      "topic": "topic-09.md",
+      "worked": null
+    },
+    {
+      "source": "T09",
+      "question": 2,
+      "task": "US high-yield growth and spread tiers",
+      "source_pages": "2",
+      "topic": "topic-09.md",
+      "worked": null
+    },
+    {
+      "source": "T09",
+      "question": 3,
+      "task": "GFC chronology and funding contagion",
+      "source_pages": "2-4",
+      "topic": "topic-09.md",
+      "worked": null
+    },
+    {
+      "source": "T09",
+      "question": 4,
+      "task": "Private credit growth and Bathla",
+      "source_pages": "4-5",
+      "topic": "topic-09.md",
+      "worked": null
+    },
+    {
+      "source": "T09",
+      "question": 5,
+      "task": "Treasuries after 2020, term and fiscal risks",
+      "source_pages": "5-6",
+      "topic": "topic-09.md",
+      "worked": null
+    },
+    {
+      "source": "T09",
+      "question": 6,
+      "task": "ACGB risk versus other sovereign bonds",
+      "source_pages": "6",
+      "topic": "topic-09.md",
+      "worked": null
+    },
+    {
+      "source": "T10",
+      "question": 1,
+      "task": "QTC central borrowing role",
+      "source_pages": "1",
+      "topic": "topic-10.md",
+      "worked": null
+    },
+    {
+      "source": "T10",
+      "question": 2,
+      "task": "Benchmark, non-benchmark and foreign bonds",
+      "source_pages": "1-2",
+      "topic": "topic-10.md",
+      "worked": null
+    },
+    {
+      "source": "T10",
+      "question": 3,
+      "task": "Syndication, reverse inquiry and tender",
+      "source_pages": "2-3",
+      "topic": "topic-10.md",
+      "worked": null
+    },
+    {
+      "source": "T10",
+      "question": 4,
+      "task": "FINAs and funding/onlending separation",
+      "source_pages": "3",
+      "topic": "topic-10.md",
+      "worked": null
+    },
+    {
+      "source": "T10",
+      "question": 5,
+      "task": "Interest-only versus amortising PLLs",
+      "source_pages": "3-4",
+      "topic": "topic-10.md",
+      "worked": null
+    },
+    {
+      "source": "T10",
+      "question": 6,
+      "task": "20-year 3× inverse floater, hedges and duration",
+      "source_pages": "4-6",
+      "topic": "topic-10.md",
+      "worked": "worked-qtc.md"
+    },
+    {
+      "source": "T03A",
+      "question": 1,
+      "task": "RWA, capital, leverage and bank ROE",
+      "source_pages": "1-3",
+      "topic": "topic-03.md",
+      "worked": "worked-adi.md"
+    },
+    {
+      "source": "T03A",
+      "question": 2,
+      "task": "SPV tranche design and stylised CLO capital",
+      "source_pages": "4",
+      "topic": "topic-03.md",
+      "worked": null
+    },
+    {
+      "source": "T03A",
+      "question": 3,
+      "task": "ADI versus RFC types and clients",
+      "source_pages": "5-6",
+      "topic": "topic-03.md",
+      "worked": null
+    },
+    {
+      "source": "T03A",
+      "question": 4,
+      "task": "Major and non-major ADI assets",
+      "source_pages": "7",
+      "topic": "topic-03.md",
+      "worked": null
+    },
+    {
+      "source": "T03A",
+      "question": 5,
+      "task": "Financial institution activity and balance sheet",
+      "source_pages": "8",
+      "topic": "topic-03.md",
+      "worked": null
+    }
+  ]
+}
